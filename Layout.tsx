@@ -33,7 +33,7 @@ const PAGE_TITLES: Record<string, string> = {
   '/media': 'Visual Documentation | GRVEZ VAULT',
   '/relational-continuity': 'Relational Continuity Hypothesis | GRVEZ VAULT',
   '/films': 'Films & Media | GRVEZ VAULT',
-  '/vaultline': 'Vaultline by Gizzy Graves | GRVEZ VAULT',
+  '/vaultline': 'Vaultline Announcement | GRVEZ VAULT',
   '/contact': 'Contact | GRVEZ VAULT',
   '/faq': 'FAQ | GRVEZ VAULT',
   '/privacy-policy': 'Privacy Policy | GRVEZ VAULT',
@@ -185,7 +185,7 @@ export function Layout({ children }: LayoutProps) {
             <li><Link to="/poetry">Sheldyn Gruhn · Poetry</Link></li>
             <li><Link to="/relational-continuity">Relational Continuity</Link></li>
             <li><Link to="/films">Films & Media</Link></li>
-            <li><Link to="/vaultline">Vaultline</Link></li>
+            <li><Link to="/vaultline">Vaultline Announcement</Link></li>
             <li><Link to="/after-dark-dwellings">After Dark Dwellings</Link></li>
           </ul>
         </div>
@@ -211,7 +211,6 @@ export function Layout({ children }: LayoutProps) {
           <h2>Connect</h2>
           <ul>
             <li><a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a></li>
-            <li><a href={`mailto:${siteConfig.vaultlineEmail}`}>{siteConfig.vaultlineEmail}</a></li>
             <li><a href="https://open.spotify.com/artist/39roC9iB8zx6jl5UWuK0Q0" target="_blank" rel="noreferrer">Spotify</a></li>
             <li><a href="https://www.youtube.com/@gizzygraves" target="_blank" rel="noreferrer">YouTube</a></li>
             <li><a href="https://soundcloud.com/sheldyn-gruhn" target="_blank" rel="noreferrer">SoundCloud</a></li>
