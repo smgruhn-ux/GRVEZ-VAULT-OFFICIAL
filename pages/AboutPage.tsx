@@ -8,10 +8,9 @@ const pillars = [
   { number: "02", title: "Manuscripts & Writing", text: "Poetry, essays, and manuscript projects that preserve the written work as it develops.", link: "/manuscripts", action: "Read the Work" },
   { number: "03", title: "Film & Documentary", text: "Documentary films, short-form visual work, and recorded material developed through GRVEZ VAULT.", link: "/films", action: "View Films" },
   { number: "04", title: "Visual Art & Design", text: "Photography, visual art, design direction, symbolism, and the aesthetic language of the Vault.", link: "/media", action: "View Visuals" },
-  { number: "05", title: "Vaultline", text: "Apparel and design created through Vaultline by Gizzy Graves, the merchandise arm connected to GRVEZ VAULT.", link: "/vaultline", action: "Enter Vaultline" },
 ];
 const pathways = [
-  ["01", "Music", "/music"], ["02", "Archive", "/archive"], ["03", "Relational Continuity", "/relational-continuity"], ["04", "Films & Media", "/films"], ["05", "Vaultline", "/vaultline"], ["06", "Contact", "/contact"],
+  ["01", "Music", "/music"], ["02", "Archive", "/archive"], ["03", "Relational Continuity", "/relational-continuity"], ["04", "Films & Media", "/films"], ["05", "Contact", "/contact"],
 ];
 
 export function AboutPage() {
