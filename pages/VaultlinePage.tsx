@@ -16,7 +16,7 @@ export function VaultlinePage() {
         </div>
         <section className="vaultline-store-cta" aria-labelledby="vaultline-notice">
           <h2 id="vaultline-notice">Closing this chapter.</h2>
-          <p>As my work continues to evolve, I have chosen to step away from the clothing line and devote more of my creative energy to music, literature, fine art, and film.</p>
+          <p>As my work continues to evolve, I have chosen to step away from the clothing line and devote more of my creative energy to literature and fine art.</p>
           <p>Vaultline remains part of the history of GRVEZ VAULT. Its designs and the ideas behind them will always belong to that chapter of the work.</p>
           <p>Thank you to everyone who supported Vaultline in any capacity. For inquiries regarding previous purchases, please contact GRVEZ VAULT.</p>
           <p>— Sheldyn Gruhn / Gizzy Graves</p>
