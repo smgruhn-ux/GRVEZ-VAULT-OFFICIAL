@@ -6,16 +6,9 @@ const contactSections = [
   {
     eyebrow: 'GRVEZ VAULT',
     title: 'General Contact',
-    description: 'For general correspondence, archive and project inquiries, and media or creative inquiries where appropriate.',
+    description: 'For general correspondence, archive and project inquiries, media or creative inquiries, and questions about previous Vaultline purchases.',
     email: 'contact@grvezvaultofficial.us',
     accent: 'vault',
-  },
-  {
-    eyebrow: 'VAULTLINE',
-    title: 'Vaultline',
-    description: 'For Vaultline correspondence, editorial inquiries, and brand-related contact.',
-    email: 'contact@vaultlineofficial.us',
-    accent: 'line',
   },
 ];
 
@@ -30,14 +23,14 @@ export function ContactPage() {
           <h1 id="contact-heading">Reach the Vault.</h1>
           <p>Direct correspondence belongs in the channel that fits the work.</p>
         </div>
-        <span className="contact-hero-index">OPEN CHANNELS<br />02 / 02</span>
+        <span className="contact-hero-index">OPEN CHANNELS<br />01 / 01</span>
       </div>
 
       <div className="contact-content">
         <div className="contact-intro">
           <p className="eyebrow">CONTACT PATHWAYS</p>
           <h2>Send the right message<br />to the right place.</h2>
-          <p>Choose the address that matches your inquiry. A clear subject and the relevant project or context make the route easier to read.</p>
+          <p>Use the address below for your inquiry. A clear subject and the relevant project or context make the route easier to read.</p>
         </div>
 
         <div className="contact-pathways">
