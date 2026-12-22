@@ -6,9 +6,6 @@ const poems = [
   { id: "011", title: "Threads of a Rope", date: "October 25, 2026", description: "Original poetry · Written Ruins" },
   { id: "010", title: "Nerves of a Harp", date: "October 22, 2026", description: "Original poetry · Written Ruins" },
   { id: "009", title: "The Hands of Those Dying", date: "October 20, 2026", description: "Original poetry · Written Ruins" },
-  { id: "004", title: "Embers", date: "April 23, 2025", description: "Early poetry archive" },
-  { id: "003", title: "Agony", date: "April 19, 2025", description: "Early poetry archive" },
-  { id: "002", title: "Angel of Death", date: "April 17, 2025", description: "Early poetry archive" },
   { id: "001", title: "Forevermore", date: "September 5, 2024", description: "Poetry Nation 2024 semifinalist" },
 ];
 

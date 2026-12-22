@@ -1,6 +1,7 @@
 import React from "react";
 import { Link, useParams } from "react-router-dom";
 import { Breadcrumb } from "../Breadcrumb";
+import { NotFoundPage } from "./NotFoundPage";
 
 const poemTypeStyles = `
 @import url('https://fonts.googleapis.com/css2?family=Forum&display=swap');
@@ -141,175 +142,15 @@ Remain in peacefulness`}
           </section>
           <div className="record-nav">
             <Link to="/manuscripts">{"\u2190"} Archive</Link>
-            <Link to="/record/002">Angel of Death {"\u2192"}</Link>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  if (id === "002") {
-    return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
-        <div className="page-content">
-          <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts", to: "/manuscripts" }, { label: "Angel of Death" }]} />
-          <p className="eyebrow">RECOVERED POEM // 002</p>
-          <h1>Angel of Death</h1>
-          <p className="record-subtitle">EARLY POETRY ARCHIVE</p>
-          <section className="archive-note">
-            <p className="eyebrow">ARCHIVE METADATA</p>
-            <p><strong>Archive ID:</strong> 002</p>
-            <p><strong>Document Type:</strong> Poem</p>
-            <p><strong>Writer:</strong> Sheldyn Gruhn</p>
-            <p><strong>Date Written:</strong> April 17, 2025</p>
-            <p><strong>Recovery Status:</strong> Complete</p>
-          </section>
-          <section className="archive-note">
-            <p className="eyebrow">RECOVERED TEXT</p>
-            <blockquote className="record-poem" style={{ whiteSpace: "pre-wrap", lineHeight: 2 }}>
-{`What is calling me
-As I gasp for air
-Trying to breathe
-From the epitome of darkness
-That is haunting me
-
-I have been swindled
-Of my Liberty
-As I can no longer grapple
-The shadows that have summoned me
-
-Alone I fall
-To my prophesy
-As the Angel of Death
-Is what's calling me`}
-            </blockquote>
-          </section>
-          <section className="archive-note">
-            <p className="eyebrow">ARCHIVIST'S NOTE</p>
-            <p>This record expands the archive's developing themes of darkness, prophecy, mortality, and loss of liberty. Several symbolic elements introduced here later reappear throughout the broader archive.</p>
-          </section>
-          <div className="record-nav">
-            <Link to="/record/001">{"\u2190"} Forevermore</Link>
-            <Link to="/record/003">Agony {"\u2192"}</Link>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  if (id === "003") {
-    return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
-        <div className="page-content">
-          <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Agony" }]} />
-          <p className="eyebrow">RECOVERED POEM // 003</p>
-          <h1>Agony</h1>
-          <p className="record-subtitle">EARLY POETRY ARCHIVE</p>
-          <section className="archive-note">
-            <p className="eyebrow">ARCHIVE METADATA</p>
-            <p><strong>Archive ID:</strong> 003</p>
-            <p><strong>Document Type:</strong> Poem</p>
-            <p><strong>Writer:</strong> Sheldyn Gruhn</p>
-            <p><strong>Date Written:</strong> April 19, 2025</p>
-            <p><strong>Recovery Status:</strong> Complete</p>
-          </section>
-          <section className="archive-note">
-            <p className="eyebrow">RECOVERED TEXT</p>
-            <blockquote className="record-poem" style={{ whiteSpace: "pre-wrap", lineHeight: 2 }}>
-{`Pondering me in agony
-As you load your barrel
-So pistic in supremacy
-Just to watch me
-Bleed here in peril
-
-Superior you must feel
-Forsaken me in betrayal
-Though too naive to
-Resignate a bare quiver
-As I pierce your unholy veil
-
-Inferior you are to me
-As I nock my bow & arrow
-To solemnly cease your supremacy
-For I scrutinize you
-Pleading in Agony`}
-            </blockquote>
-          </section>
-          <section className="archive-note">
-            <p className="eyebrow">ARCHIVIST'S NOTE</p>
-            <p>This recovered record introduces imagery of conflict, betrayal, resistance, and moral confrontation. The weapon symbolism and emotional tension continue themes that evolve throughout later works in the archive.</p>
-          </section>
-          <div className="record-nav">
-            <Link to="/record/002">{"\u2190"} Angel of Death</Link>
-            <Link to="/record/004">Embers {"\u2192"}</Link>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  if (id === "004") {
-    return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
-        <div className="page-content">
-          <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Embers" }]} />
-          <p className="eyebrow">RECOVERED POEM // 004</p>
-          <h1>Embers</h1>
-          <p className="record-subtitle">EARLY POETRY ARCHIVE</p>
-          <section className="archive-note">
-            <p className="eyebrow">ARCHIVE METADATA</p>
-            <p><strong>Archive ID:</strong> 004</p>
-            <p><strong>Document Type:</strong> Poem</p>
-            <p><strong>Writer:</strong> Sheldyn Gruhn</p>
-            <p><strong>Date Written:</strong> April 23, 2025</p>
-            <p><strong>Source:</strong> Poetry Nation</p>
-            <p><strong>Recovery Status:</strong> Complete</p>
-          </section>
-          <section className="archive-note">
-            <p className="eyebrow">RECOVERED TEXT</p>
-            <blockquote className="record-poem" style={{ whiteSpace: "pre-wrap", lineHeight: 2 }}>
-{`The fire cracks and the embers brew
-Whilst the stars sing as I cry and plead,
-For I render you, my love
-To please come back to me
-
-As I watch you go up in flames
-I'm pondering your face that's
-Burning a hole
-Into my memory
-
-This pain is just too real
-I beg the fire to lie and bring you back to me
-As my heart bleeds for you and
-Your flames smolder into ember,
-My soul aches to remember the love
-That you gave me..
-As you are my forever
-
-Once the fire dies,
-So do I.
-For I am drawn to the shadows
-That have left me ridden in despair
-As this life I cannot battle
-Without you here..
-
-I can no longer bear this pain,
-So, I must follow you
-As I surrender my life to be
-The embers in your flame.`}
-            </blockquote>
-          </section>
-          <section className="archive-note">
-            <p className="eyebrow">ARCHIVIST'S NOTE</p>
-            <p>This record marks a significant evolution in the archive. Fire, memory, loss, shadows, and enduring attachment begin converging into recurring motifs that continue throughout later poems, manuscripts, songs, symbols, and documentary material.</p>
-          </section>
-          <div className="record-nav">
-            <Link to="/record/003">{"\u2190"} Agony</Link>
             <Link to="/record/005">Next Record {"\u2192"}</Link>
           </div>
         </div>
       </section>
     );
+  }
+
+  if (id === "002" || id === "003" || id === "004") {
+    return <NotFoundPage />;
   }
 
   if (id === "005") {
@@ -325,7 +166,7 @@ The embers in your flame.`}
             <p>This archive record has been identified within the chronology but has not yet been fully restored.</p>
           </section>
           <div className="record-nav">
-            <Link to="/record/004">{"\u2190"} Embers</Link>
+            <Link to="/record/001">{"\u2190"} Forevermore</Link>
             <Link to="/record/006">Next {"\u2192"}</Link>
           </div>
         </div>

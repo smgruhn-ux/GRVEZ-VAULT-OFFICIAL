@@ -24,27 +24,6 @@ const restoredRecords = [
     preview: '"Forevermore\nShall our souls\nBe intertwined..."',
     source: "Early Poetry Archive",
   },
-  {
-    id: "002",
-    type: "RECOVERED POEM",
-    title: "Angel of Death",
-    preview: '"What is calling me\nAs I gasp for air\nTrying to breathe..."',
-    source: "Early Poetry Archive",
-  },
-  {
-    id: "003",
-    type: "RECOVERED POEM",
-    title: "Agony",
-    preview: '"Pondering me in agony\nAs you load your barrel..."',
-    source: "Early Poetry Archive",
-  },
-  {
-    id: "004",
-    type: "RECOVERED POEM",
-    title: "Embers",
-    preview: '"Once the fire dies,\nSo do I.\nFor I am drawn to the shadows..."',
-    source: "Early Poetry Archive",
-  },
 ];
 
 const poetry = [...restoredRecords].sort((a,b) => Number(a.id) - Number(b.id));

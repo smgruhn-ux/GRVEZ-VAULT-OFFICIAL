@@ -10,7 +10,7 @@ const collections = [
     description: "Poetry, journals, manuscripts, research notes, and the creative works that form the foundation of the archive.",
     link: "/manuscripts",
     action: "OPEN RECORD",
-    detail: "8 records preserved",
+    detail: "Selected records",
   },
   {
     id: "music",
@@ -136,7 +136,7 @@ export function ArchivePage() {
             <blockquote className="vault-quote">
               Nothing has been rewritten.<br />
               Nothing has been relocated.<br />
-              Nothing has been removed.
+              The original works remain preserved.
             </blockquote>
           </div>
         </section>
