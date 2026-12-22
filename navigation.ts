@@ -11,7 +11,6 @@ export const navigation: NavItem[] = [
     label: 'Music',
     children: [
       { path: '/about/gizzy-graves', label: 'Gizzy Graves' },
-      { path: '/dxxd-grvez', label: 'DXXD GRVEZ' },
       { path: '/music', label: 'Releases' },
     ]
   },

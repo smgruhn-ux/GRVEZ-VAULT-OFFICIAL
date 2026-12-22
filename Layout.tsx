@@ -25,7 +25,6 @@ const PAGE_TITLES: Record<string, string> = {
   '/about': 'About | GRVEZ VAULT',
   '/about/gizzy-graves': 'Gizzy Graves | GRVEZ VAULT',
   '/about/dmonix': 'DMONIX | GRVEZ VAULT',
-  '/dxxd-grvez': 'DXXD GRVEZ | GRVEZ VAULT',
   '/music': 'Music | GRVEZ VAULT',
   '/archive': 'The Archive | GRVEZ VAULT',
   '/record/001': 'Forevermore | Sheldyn Gruhn · GRVEZ VAULT',
@@ -49,7 +48,7 @@ export function Layout({ children }: LayoutProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [expandedMobile, setExpandedMobile] = useState<string | null>(null);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 16);
@@ -109,6 +108,13 @@ export function Layout({ children }: LayoutProps) {
       observer?.disconnect();
     };
   }, [pathname]);
+
+  useEffect(() => {
+    if (pathname === '/music' && hash === '#out-of-order') {
+      const frame = requestAnimationFrame(() => document.getElementById('out-of-order')?.scrollIntoView({block: 'start'}));
+      return () => cancelAnimationFrame(frame);
+    }
+  }, [pathname, hash]);
 
   const closeMenu = () => {
     setMenuOpen(false);
@@ -211,7 +217,6 @@ export function Layout({ children }: LayoutProps) {
           <ul>
             <li><Link to="/about">About GRVEZ VAULT</Link></li>
             <li><Link to="/about/gizzy-graves">Gizzy Graves</Link></li>
-            <li><Link to="/dxxd-grvez">DXXD GRVEZ</Link></li>
             <li><Link to="/about/dmonix">DMONIX</Link></li>
             <li><Link to="/contact">Contact</Link></li>
           </ul>

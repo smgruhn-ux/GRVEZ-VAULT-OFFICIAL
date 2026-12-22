@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { siteConfig } from "../site-config";
+import { outOfOrderEP } from "../releases";
 
 function ApprovedImage({
   src,
@@ -72,18 +73,17 @@ export function HomePage() {
       </section>
       <section className="out-of-order-promo" aria-labelledby="out-of-order-home-heading">
         <div className="out-of-order-promo-copy">
-          <p className="eyebrow">DXXD GRVEZ / NEW RELEASE / 2026</p>
+          <p className="eyebrow">2026 · EP</p>
           <h2 id="out-of-order-home-heading">OUT OF ORDER</h2>
-          <p className="out-of-order-promo-byline">GIZZY GRAVES × DMONIX</p>
-          <p>Gizzy Graves built the grave. DXXD GRVEZ is what crawled out.</p>
-          <p>The archive remains. The sound evolved. The grave got louder.</p>
-          <p className="out-of-order-promo-detail">6-TRACK DEBUT EP · AVAILABLE NOW</p>
+          <p className="out-of-order-promo-byline">{outOfOrderEP.artist}</p>
+          <p>{outOfOrderEP.note}</p>
+          <p className="out-of-order-promo-detail">6-TRACK EP · AVAILABLE NOW</p>
           <div className="out-of-order-promo-actions">
-            <Link to="/dxxd-grvez#out-of-order" className="metal-button">Explore the EP →</Link>
-            <a href="https://music.apple.com/us/album/out-of-order-ep/6820591312" target="_blank" rel="noreferrer" className="metal-button secondary">Find on Apple Music ↗</a>
+            <Link to="/music#out-of-order" className="metal-button">Explore the EP →</Link>
+            <a href={outOfOrderEP.appleMusic} target="_blank" rel="noreferrer" className="metal-button secondary">Find on Apple Music ↗</a>
           </div>
         </div>
-        <div className="out-of-order-promo-art"><img src="/842255732_17906498292591284_1690210242918157018_n.jpg" alt="DXXD GRVEZ — Out of Order official EP cover" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "/DXXD_GRVEZ.PNG"; }} /></div>
+        <div className="out-of-order-promo-art"><img src={outOfOrderEP.image} alt="Out of Order official EP cover" loading="lazy" /></div>
       </section>
       <section className="home-row"><div className="home-row-header"><div><h2 className="home-row-title">Latest Music</h2></div><Link to="/music" className="home-row-link">View All Music →</Link></div><div className="home-row-items"><a href="https://open.spotify.com/album/4hsTeEGzRphu35zOeFoV5l" target="_blank" rel="noreferrer" className="home-row-item"><div className="home-row-item-img"><img src="/voodoo-bane.jpg" alt="Voodoo Bane artwork" loading="lazy" /></div><p className="home-row-item-title">Voodoo Bane</p></a><a href="https://open.spotify.com/album/4uNlB0ql9fuhJ4DjV1vARL" target="_blank" rel="noreferrer" className="home-row-item"><div className="home-row-item-img"><img src="/under-my-tongue.jpg" alt="Under My Tongue artwork" loading="lazy" /></div><p className="home-row-item-title">Under My Tongue</p></a></div></section>
       <section className="home-row"><div className="home-row-header"><div><h2 className="home-row-title">Archive Highlights</h2></div><Link to="/archive" className="home-row-link">View All Archive →</Link></div><div className="home-row-items"><Link to="/record/001" className="home-row-item"><div className="home-row-item-img"><img src="/FOREVERMORE POEM COVER PHOTO.png" alt="Forevermore poem cover" loading="lazy" /></div><p className="home-row-item-title">Forevermore</p><p className="home-row-item-type">Recovered Poem</p></Link><Link to="/record/008" className="home-row-item"><div className="home-row-item-img"><img src="/founding-edition.jpeg" alt="Founding Edition" loading="lazy" /></div><p className="home-row-item-title">Founding Edition</p><p className="home-row-item-type">Manuscript</p></Link></div></section>

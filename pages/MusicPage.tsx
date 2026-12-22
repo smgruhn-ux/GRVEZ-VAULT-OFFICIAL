@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { artistLinks } from '../artist-links';
-import { gizzyGravesReleases, dxxdGrvezReleases } from '../releases';
+import { gizzyGravesReleases, gizzyGravesFeatDmonix, outOfOrderEP } from '../releases';
 import { HeroArtwork } from '../HeroArtwork';
 
 function ListenLinks() {
@@ -34,21 +34,14 @@ export function MusicPage() {
     return () => { document.title = "GRVEZ VAULT | Music · Archive · Manuscripts · Media"; };
   }, []);
 
-  const gizzyFeatured = gizzyGravesReleases.filter((release) => release.image || release.listenUrl).slice(0, 2);
-  const dxxdFeatured = dxxdGrvezReleases.slice(0, 2);
+  const gizzyFeatured = [...gizzyGravesReleases, ...gizzyGravesFeatDmonix].filter((release) => release.image || release.listenUrl).slice(0, 2);
 
   return (
     <section className="page-section music-page" aria-labelledby="music-heading">
       <div className="page-hero"><HeroArtwork image="/GRVEZ_VAULT_Music_Pathway.png" alt="GRVEZ VAULT music" loading="eager" clean /></div>
       <div className="page-content">
-        <div className="page-intro"><p className="eyebrow">MUSIC</p><h1 id="music-heading">Recorded Chapters</h1><p>Music created through the GRVEZ VAULT creative world, spanning the distinct identities of Gizzy Graves and DXXD GRVEZ. All songs written by Sheldyn Gruhn.</p></div>
+        <div className="page-intro"><p className="eyebrow">MUSIC</p><h1 id="music-heading">Recorded Chapters</h1><p>Original music by Gizzy Graves, written by Sheldyn Gruhn.</p></div>
 
-        <section className="out-of-order-band-feature" aria-label="New DXXD GRVEZ EP">
-          <p className="eyebrow">FEATURED NEW RELEASE</p>
-          <h2>OUT OF ORDER — DXXD GRVEZ</h2>
-          <p>Gizzy Graves × DMONIX. Six tracks. Available now.</p>
-          <Link to="/dxxd-grvez#out-of-order" className="metal-button">Explore Out of Order →</Link>
-        </section>
         <section id="gizzy-graves" className="artist-section">
           <p className="eyebrow">ARTIST</p><h2>Gizzy Graves</h2>
           <p className="artist-intro">Artist identity curated by Sheldyn Gruhn, centered on dark alternative rock, industrial metal, hard rock, and nu-metal.</p>
@@ -57,12 +50,23 @@ export function MusicPage() {
           <div className="artist-listen"><p className="eyebrow small">OFFICIAL LISTENING</p><ListenLinks /></div>
         </section>
 
-        <section id="dxxd-grvez" className="artist-section">
-          <p className="eyebrow">PROJECT</p><h2>DXXD GRVEZ</h2>
-          <p className="artist-intro">Dark alternative and heavy music project formed by Gizzy Graves and DMONIX.</p>
-          <Link to="/dxxd-grvez" className="metal-button secondary">Project Page</Link>
-          <div className="featured-release-list">{dxxdFeatured.map((release) => <CurrentRelease key={release.title} {...release} />)}</div>
-          <div className="artist-listen"><p className="eyebrow small">OFFICIAL LISTENING</p><ListenLinks /></div>
+        <section id="out-of-order" className="out-of-order-band-feature" aria-labelledby="out-of-order-heading" style={{scrollMarginTop:"7rem"}}>
+          <div className="dxxd-discography-release">
+            <img src={outOfOrderEP.image} alt="Out of Order official EP cover" loading="lazy" />
+            <div className="dxxd-discography-info">
+              <p className="eyebrow">2026 · EP</p>
+              <h2 id="out-of-order-heading">OUT OF ORDER</h2>
+              <p className="out-of-order-promo-byline">{outOfOrderEP.artist} · 6 TRACKS</p>
+              <p>{outOfOrderEP.note}</p>
+              <div className="out-of-order-promo-actions">
+                <a className="metal-button" href={outOfOrderEP.appleMusic} target="_blank" rel="noreferrer">Listen on Apple Music ↗</a>
+                <a className="metal-button secondary" href={outOfOrderEP.spotify} target="_blank" rel="noreferrer">Find on Spotify ↗</a>
+              </div>
+            </div>
+          </div>
+          <h3 className="dxxd-section-label">Tracklist</h3>
+          <ol className="dxxd-tracklist">{outOfOrderEP.tracks.map((track, index) => <li key={track}><span>{track}</span><span>{String(index + 1).padStart(2, "0")}</span></li>)}</ol>
+          <p className="dxxd-tracklist-note">Songwriting: Sheldyn Gruhn</p>
         </section>
       </div>
     </section>

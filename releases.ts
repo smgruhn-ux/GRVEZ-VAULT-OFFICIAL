@@ -46,17 +46,17 @@ export const gizzyGravesFeatDmonix: Release[] = [
   { title: 'FOREVERMORE', artist: 'Gizzy Graves feat. DMONIX', image: '', listenUrl: '', lyricsUrl: '', creditsUrl: '' },
 ];
 
-export const dxxdGrvezReleases: Release[] = [
-  { title: 'HEAD NOISE', artist: 'DXXD GRVEZ', image: '/HEAD NOISE COVER.svg', listenUrl: 'https://soundcloud.com/sheldyn-gruhn', lyricsUrl: '', creditsUrl: '' },
-  { title: 'UNDER AND OVER', artist: 'DXXD GRVEZ', image: '/UNDER AND OVER COVER.png', listenUrl: '', lyricsUrl: '', creditsUrl: '' },
-  { title: 'PRESSURE SICK', artist: 'DXXD GRVEZ', image: '/PRESSURE SICK COVER.png', listenUrl: '', lyricsUrl: '', creditsUrl: '' },
-];
-
-export const dxxdGrvezFeatDmonix: Release[] = [];
+export const outOfOrderEP = {
+  title: 'Out of Order',
+  artist: 'DXXD GRVEZ',
+  image: '/842255732_17906498292591284_1690210242918157018_n.jpg',
+  appleMusic: 'https://music.apple.com/us/album/out-of-order-ep/6820591312',
+  spotify: 'https://open.spotify.com/search/DXXD%20GRVEZ%20Out%20of%20Order',
+  note: "Out of Order was released under DXXD GRVEZ, a collaborative music project between Gizzy Graves and DMONIX. The EP retains its original artist credit.",
+  tracks: ['Head Noise', 'Withering', 'Out of Order', 'Warning Sign', 'Under and Over', 'Presure Sick'],
+};
 
 export const releases = [
   ...gizzyGravesReleases,
   ...gizzyGravesFeatDmonix,
-  ...dxxdGrvezReleases,
-  ...dxxdGrvezFeatDmonix,
 ];
