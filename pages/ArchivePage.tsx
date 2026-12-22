@@ -28,7 +28,7 @@ const collections = [
     description: "Artwork, photography, symbols, concept art, and visual evidence from across the archive.",
     link: "/media",
     action: "VIEW RECORD",
-    detail: "5 records catalogued",
+    detail: "7 exhibitions catalogued",
   },
 ];
 

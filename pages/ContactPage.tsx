@@ -1,13 +1,14 @@
 import React from 'react';
 import { HeroArtwork } from '../HeroArtwork';
 import './ContactPage.css';
+import { siteConfig } from '../site-config';
 
 const contactSections = [
   {
     eyebrow: 'GRVEZ VAULT',
     title: 'General Contact',
     description: 'For general correspondence, archive and project inquiries, media or creative inquiries, and questions about previous Vaultline purchases.',
-    email: 'contact@grvezvaultofficial.us',
+    email: siteConfig.contactEmail,
     accent: 'vault',
   },
 ];
@@ -33,6 +34,7 @@ export function ContactPage() {
           <p>Use the address below for your inquiry. A clear subject and the relevant project or context make the route easier to read.</p>
         </div>
 
+        <p>For current fine art, commissions and literary work, please visit <a href={siteConfig.portfolioUrl}>Sheldyn Gruhn — Fine Art &amp; Literature</a>.</p>
         <div className="contact-pathways">
           {contactSections.map((section, index) => (
             <article className={`contact-pathway contact-pathway-${section.accent}`} key={section.title}>

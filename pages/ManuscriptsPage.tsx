@@ -4,6 +4,13 @@ import { Breadcrumb } from "../Breadcrumb";
 
 const restoredRecords = [
   {
+    id: "011",
+    type: "ORIGINAL POEM",
+    title: "Threads of a Rope",
+    preview: "\"My limbs feel like threads of a rope\nSome tugged and worn\nOthers set on fire...\"",
+    source: "Sheldyn Gruhn · October 25, 2026",
+  },
+  {
     id: "009",
     type: "ORIGINAL POEM",
     title: "The Hands of Those Dying",
@@ -27,7 +34,7 @@ const restoredRecords = [
 ];
 
 const poetry = [...restoredRecords].sort((a,b) => Number(a.id) - Number(b.id));
-const featured = restoredRecords.slice(0, 2);
+const featured = restoredRecords.filter(record => record.id === "009" || record.id === "010");
 
 const stormStyles = `
 .manuscripts-reimagined .storm-hero { background:linear-gradient(180deg,rgba(6,9,11,.18),rgba(6,9,11,.65)),url('/manuscripts-hero.jpg') center 47% / cover no-repeat; }

@@ -1,9 +1,13 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { siteConfig } from '../site-config';
 
 const faqs = [
+  { question: 'Where can I find Sheldyn Gruhn’s current fine art and poetry?', answer: <>Visit her independent <a href={siteConfig.portfolioUrl}>Fine Art &amp; Literature portfolio</a>.</> },
+  { question: 'Is Vaultline still accepting orders?', answer: <>No. Read the <Link to="/vaultline">Vaultline announcement</Link> or <Link to="/contact">contact GRVEZ VAULT</Link> about a previous purchase.</> },
   {
     question: 'How can I contact GRVEZ VAULT?',
-    answer: 'Use the official email addresses listed on the contact page.'
+    answer: <>Use the official email address on the <Link to="/contact">contact page</Link>.</>
   },
   {
     question: 'Where can I listen to the featured releases?',

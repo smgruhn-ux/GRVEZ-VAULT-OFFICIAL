@@ -28,6 +28,11 @@ const PAGE_TITLES: Record<string, string> = {
   '/dxxd-grvez': 'DXXD GRVEZ | GRVEZ VAULT',
   '/music': 'Music | GRVEZ VAULT',
   '/archive': 'The Archive | GRVEZ VAULT',
+  '/record/001': 'Forevermore | Sheldyn Gruhn · GRVEZ VAULT',
+  '/record/008': 'Relational Continuity Hypothesis | Founding Edition · GRVEZ VAULT',
+  '/record/009': 'The Hands of Those Dying | Sheldyn Gruhn · GRVEZ VAULT',
+  '/record/010': 'Nerves of a Harp | Sheldyn Gruhn · GRVEZ VAULT',
+  '/record/011': 'Threads of a Rope | Sheldyn Gruhn · GRVEZ VAULT',
   '/manuscripts': 'Manuscripts | GRVEZ VAULT',
   '/poetry': 'Sheldyn Gruhn | Poetry & Written Ruins | GRVEZ VAULT',
   '/media': 'Visual Documentation | GRVEZ VAULT',
@@ -62,6 +67,17 @@ export function Layout({ children }: LayoutProps) {
     if (title) document.title = title;
     else if (pathname.startsWith('/record/')) document.title = 'Archive Record | GRVEZ VAULT';
     else document.title = 'GRVEZ VAULT | Music \u00b7 Archive \u00b7 Manuscripts \u00b7 Media';
+
+    const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (canonical) canonical.href = new URL(pathname, `https://${siteConfig.siteUrl}`).href;
+    const robots = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
+    const isRetiredRecord = /^\/record\/00[234567]\/?$/.test(pathname);
+    if (robots) robots.content = isRetiredRecord ? "noindex, follow" : "index, follow";
+    if (/^\/record\/00[234]\/?$/.test(pathname)) document.title = "Not Found | GRVEZ VAULT";
+    const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+    if (ogUrl && canonical) ogUrl.content = canonical.href;
+    const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = document.title;
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduceMotion) return;
@@ -183,6 +199,7 @@ export function Layout({ children }: LayoutProps) {
             <li><Link to="/archive">Archive</Link></li>
             <li><Link to="/manuscripts">Manuscripts</Link></li>
             <li><Link to="/poetry">Sheldyn Gruhn · Poetry</Link></li>
+            <li><a href={siteConfig.portfolioUrl}>Fine Art &amp; Literature</a></li>
             <li><Link to="/relational-continuity">Relational Continuity</Link></li>
             <li><Link to="/films">Films & Media</Link></li>
             <li><Link to="/vaultline">Vaultline Announcement</Link></li>

@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { siteConfig } from "../site-config";
 
 function ApprovedImage({
   src,
@@ -59,6 +60,9 @@ export function HomePage() {
         </div>
         <div className="home-hero-v2-grain" aria-hidden="true" />
       </a>
+      <section className="archive-feature" style={{maxWidth: "1080px", margin: "2rem auto", padding: "1.5rem"}} aria-labelledby="portfolio-heading">
+        <div className="archive-feature-content"><p className="eyebrow">SHELDYN GRUHN</p><h2 id="portfolio-heading">Fine Art &amp; Literature</h2><p>Explore my current work in fine art and literature at my independent portfolio.</p><a href={siteConfig.portfolioUrl} className="metal-button">Visit the portfolio →</a></div>
+      </section>
       <section className="pathways-grid" id="pathways">
         <Link to="/music" className="pathway-panel"><div className="pathway-panel-bg"><ApprovedImage src="/GRVEZ_VAULT_Music_Pathway.png" fallback="/music-hero.png" alt="" /></div><div className="pathway-panel-content"><h2>Music</h2><p className="pathway-tagline">Sound lives on</p><span className="pathway-action">Explore Music →</span></div></Link>
         <Link to="/archive" className="pathway-panel"><div className="pathway-panel-bg"><ApprovedImage src="/GRVEZ_VAULT_Archive_Pathway.png" fallback="/manuscripts-hero.png" alt="" /></div><div className="pathway-panel-content"><h2>Archive</h2><p className="pathway-tagline">Preserve the record</p><span className="pathway-action">Browse Archive →</span></div></Link>

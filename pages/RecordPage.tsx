@@ -37,8 +37,8 @@ export function RecordPage() {
             </blockquote>
           </section>
           <div className="record-nav">
-            <Link to="/poetry">{"\u2190"} All Poetry</Link>
-            <Link to="/record/010">Nerves of a Harp {"\u2192"}</Link>
+            <Link to="/record/010">{"\u2190"} Nerves of a Harp</Link>
+            <Link to="/poetry">All Poetry {"\u2192"}</Link>
           </div>
         </div>
       </section>
@@ -47,7 +47,8 @@ export function RecordPage() {
 
   if (id === "009") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts", to: "/manuscripts" }, { label: "The Hands of Those Dying" }]} />
           <p className="eyebrow">ORIGINAL POEM // 009</p>
@@ -66,8 +67,8 @@ export function RecordPage() {
             </blockquote>
           </section>
           <div className="record-nav">
-            <Link to="/manuscripts">{"\\u2190"} All Manuscripts</Link>
-            <Link to="/record/010">Nerves of a Harp {"\\u2192"}</Link>
+            <Link to="/record/001">{"\u2190"} Forevermore</Link>
+            <Link to="/record/010">Nerves of a Harp {"\u2192"}</Link>
           </div>
         </div>
       </section>
@@ -76,7 +77,8 @@ export function RecordPage() {
 
   if (id === "010") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts", to: "/manuscripts" }, { label: "Nerves of a Harp" }]} />
           <p className="eyebrow">ORIGINAL POEM // 010</p>
@@ -95,8 +97,8 @@ export function RecordPage() {
             </blockquote>
           </section>
           <div className="record-nav">
-            <Link to="/manuscripts">{"\\u2190"} All Manuscripts</Link>
-            <Link to="/record/009">The Hands of Those Dying {"\\u2192"}</Link>
+            <Link to="/record/009">{"\u2190"} The Hands of Those Dying</Link>
+            <Link to="/record/011">Threads of a Rope {"\u2192"}</Link>
           </div>
         </div>
       </section>
@@ -105,7 +107,8 @@ export function RecordPage() {
 
   if (id === "001") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts", to: "/manuscripts" }, { label: "Forevermore" }]} />
           <p className="eyebrow">RECOVERED POEM // 001</p>
@@ -141,8 +144,8 @@ Remain in peacefulness`}
             <p>The earliest recovered poetic record currently preserved within the archive. Themes of permanence, devotion, mortality, and continuity introduced here echo throughout later poems, manuscripts, and documentary material.</p>
           </section>
           <div className="record-nav">
-            <Link to="/manuscripts">{"\u2190"} Archive</Link>
-            <Link to="/record/005">Next Record {"\u2192"}</Link>
+            <Link to="/poetry">{"\u2190"} All Poetry</Link>
+            <Link to="/record/009">The Hands of Those Dying {"\u2192"}</Link>
           </div>
         </div>
       </section>
@@ -155,7 +158,8 @@ Remain in peacefulness`}
 
   if (id === "005") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Record 005" }]} />
           <p className="eyebrow">RECOVERED RECORD // 005</p>
@@ -176,7 +180,8 @@ Remain in peacefulness`}
 
   if (id === "006") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Record 006" }]} />
           <p className="eyebrow">RECOVERED RECORD // 006</p>
@@ -197,7 +202,8 @@ Remain in peacefulness`}
 
   if (id === "007") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Record 007" }]} />
           <p className="eyebrow">RECOVERED RECORD // 007</p>
@@ -218,7 +224,8 @@ Remain in peacefulness`}
 
   if (id === "008") {
     return (
-      <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+      <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
         <div className="page-content">
           <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Founding Edition" }]} />
           <p className="eyebrow">RECOVERED FRAGMENT // 008</p>
@@ -251,7 +258,7 @@ Remain in peacefulness`}
             <p>The Founding Edition represents the current endpoint of the recovered archive chronology. Earlier records preserve the creative works that preceded its publication and form part of the broader documentary timeline presented throughout this archive.</p>
           </section>
           <div className="record-nav">
-            <Link to="/record/007">{"\u2190"} Previous</Link>
+            <Link to="/relational-continuity">{"\u2190"} Research overview</Link>
             <Link to="/manuscripts">Return to Archive {"\u2192"}</Link>
           </div>
         </div>
@@ -260,7 +267,8 @@ Remain in peacefulness`}
   }
 
   return (
-    <section className="page-section poetry-reading-page">\n        <style>{poemTypeStyles}</style>
+    <section className="page-section poetry-reading-page">
+        <style>{poemTypeStyles}</style>
       <div className="page-content">
         <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: `Record ${id}` }]} />
         <p className="eyebrow">ARCHIVE RECORD</p>

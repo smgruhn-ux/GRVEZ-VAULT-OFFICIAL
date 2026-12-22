@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { HeroArtwork } from "../HeroArtwork";
+import { siteConfig } from "../site-config";
 
 export function VaultlinePage() {
   return (
@@ -21,7 +22,7 @@ export function VaultlinePage() {
           <p>Thank you to everyone who supported Vaultline in any capacity. For inquiries regarding previous purchases, please contact GRVEZ VAULT.</p>
           <p>— Sheldyn Gruhn / Gizzy Graves</p>
           <p>Discover the next chapter of my creative work through my independent exhibition of fine art and literature.</p>
-          <p><a href="https://sheldyngruhnpoetry.us.mw/" className="metal-button" target="_blank" rel="noopener noreferrer">EXPLORE SHELDYN GRUHN — FINE ART &amp; LITERATURE</a></p>
+          <p><a href={siteConfig.portfolioUrl} className="metal-button" target="_blank" rel="noopener noreferrer">EXPLORE SHELDYN GRUHN — FINE ART &amp; LITERATURE</a></p>
           <Link to="/contact" className="metal-button">CONTACT GRVEZ VAULT</Link>
         </section>
       </div>

@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Breadcrumb } from "../Breadcrumb";
+import { siteConfig } from "../site-config";
 
 const poems = [
   { id: "011", title: "Threads of a Rope", date: "October 25, 2026", description: "Original poetry · Written Ruins" },
@@ -46,6 +47,7 @@ export function SheldynGruhnPage() {
         <h2 id="about-author">About Sheldyn Gruhn</h2>
         <p>Sheldyn Gruhn is a poet and songwriter whose work explores psychological tension, emotional intensity, and surreal imagery. Her poems often transform internal experiences into physical landscapes, instruments, and voices. Through <em>Written Ruins</em>, she brings poetry into spoken-word and cinematic forms while maintaining a distinct literary identity within GRVEZ VAULT.</p>
         <p>Gruhn also creates music as Gizzy Graves. Her poetry is published and credited under her own name, Sheldyn Gruhn.</p>
+        <p><a href={siteConfig.portfolioUrl} className="author-link">Visit Sheldyn Gruhn — Fine Art &amp; Literature ↗</a></p>
       </section>
       <section className="author-section" aria-labelledby="recognition">
         <p className="author-kicker">Selected Recognition</p>
