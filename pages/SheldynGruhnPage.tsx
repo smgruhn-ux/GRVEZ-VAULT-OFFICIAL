@@ -77,7 +77,7 @@ export function SheldynGruhnPage() {
       <section className="author-section" aria-labelledby="literary-contact">
         <p className="author-kicker">Literary Inquiries</p>
         <h2 id="literary-contact">Contact</h2>
-        <p>For literary correspondence, publication inquiries, and spoken-word opportunities, contact GRVEZ VAULT and reference Sheldyn Gruhn.</p>
+        <p>Literary correspondence, publication inquiries, and spoken-word opportunities.</p>
         <Link className="author-link" to="/contact">Contact GRVEZ VAULT →</Link>
         <p className="author-note">All poetry © Sheldyn Gruhn. All rights reserved.</p>
       </section>

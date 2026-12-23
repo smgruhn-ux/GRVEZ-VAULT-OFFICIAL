@@ -7,7 +7,7 @@ const faqs = [
   { question: 'Is Vaultline still accepting orders?', answer: <>No. Read the <Link to="/vaultline">Vaultline announcement</Link> or <Link to="/contact">contact GRVEZ VAULT</Link> about a previous purchase.</> },
   {
     question: 'How can I contact GRVEZ VAULT?',
-    answer: <>Use the official email address on the <Link to="/contact">contact page</Link>.</>
+    answer: <><a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.</>
   },
   {
     question: 'Where can I listen to the featured releases?',
@@ -26,7 +26,6 @@ export function FaqPage() {
         <div className="page-intro">
           <p className="eyebrow">FAQ</p>
           <h1 id="faq-heading">Frequently asked questions</h1>
-          <p className="info-page">A concise guide to the most common questions around the GRVEZ VAULT experience.</p>
         </div>
         <div className="archive-stack">
           {faqs.map((item) => (

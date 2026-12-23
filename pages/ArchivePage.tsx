@@ -78,8 +78,7 @@ export function ArchivePage() {
         </div>
 
         <section className="archive-directory">
-          <p className="eyebrow">ARCHIVE COLLECTIONS</p>
-          <h2>Select a collection.</h2>
+          <h2>Archive Collections</h2>
 
           <div className="archive-record-grid">
             {collections.map((col) => (

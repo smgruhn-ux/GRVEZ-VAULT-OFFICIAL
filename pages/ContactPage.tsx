@@ -22,38 +22,26 @@ export function ContactPage() {
         <div className="contact-hero-copy">
           <p className="eyebrow">GRVEZ VAULT // CONTACT</p>
           <h1 id="contact-heading">Reach the Vault.</h1>
-          <p>Direct correspondence belongs in the channel that fits the work.</p>
         </div>
-        <span className="contact-hero-index">OPEN CHANNELS<br />01 / 01</span>
       </div>
 
       <div className="contact-content">
-        <div className="contact-intro">
-          <p className="eyebrow">CONTACT PATHWAYS</p>
-          <h2>Send the right message<br />to the right place.</h2>
-          <p>Use the address below for your inquiry. A clear subject and the relevant project or context make the route easier to read.</p>
-        </div>
-
         <p>For current fine art, commissions and literary work, please visit <a href={siteConfig.portfolioUrl}>Sheldyn Gruhn — Fine Art &amp; Literature</a>.</p>
         <div className="contact-pathways">
-          {contactSections.map((section, index) => (
+          {contactSections.map((section) => (
             <article className={`contact-pathway contact-pathway-${section.accent}`} key={section.title}>
-              <div className="contact-pathway-top"><span>0{index + 1}</span><span>{section.eyebrow}</span></div>
+              <div className="contact-pathway-top"><span>{section.eyebrow}</span></div>
               <div className="contact-pathway-body">
-                <h3>{section.title}</h3>
+                <h2>{section.title}</h2>
                 <p>{section.description}</p>
               </div>
               <a className="contact-email" href={`mailto:${section.email}`}>
-                <span>{section.email}</span><span aria-hidden="true">↗</span>
+                <span>{section.email}</span><span aria-hidden="true">→</span>
               </a>
             </article>
           ))}
         </div>
 
-        <aside className="contact-guidance">
-          <div><p className="eyebrow">A CLEAR ROUTE</p><h2>Specific beats broad.</h2></div>
-          <p>Use a clear subject line and name the project or context in the first message. It keeps the exchange focused and sends the inquiry to the right place without unnecessary back-and-forth.</p>
-        </aside>
       </div>
     </section>
   );
