@@ -4,6 +4,7 @@ import { siteConfig } from '../site-config';
 
 const faqs = [
   { question: 'Where can I find Sheldyn Gruhn’s current fine art and poetry?', answer: <>Visit her independent <a href={siteConfig.portfolioUrl}>Fine Art &amp; Literature portfolio</a>.</> },
+  { question: 'Who handles literary correspondence?', answer: <>For publication and spoken-word inquiries, <a href={`mailto:${siteConfig.literaryEmail}`}>contact Sheldyn Gruhn directly</a>.</> },
   { question: 'Is Vaultline still accepting orders?', answer: <>No. Read the <Link to="/vaultline">Vaultline announcement</Link> or <Link to="/contact">contact GRVEZ VAULT</Link> about a previous purchase.</> },
   {
     question: 'How can I contact GRVEZ VAULT?',

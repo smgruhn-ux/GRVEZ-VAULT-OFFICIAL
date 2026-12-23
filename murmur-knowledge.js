@@ -543,6 +543,15 @@ export const entries = [
     ]
   ],
   [
+    "literary-contact",
+    ["literary correspondence", "literary inquiries", "publication inquiries", "literary contact", "contact sheldyn gruhn", "poetry submissions", "spoken word opportunities", "literary agent", "publisher"],
+    "Literary correspondence, publication inquiries and spoken-word opportunities are handled directly by Sheldyn Gruhn, independently of GRVEZ VAULT.",
+    [
+      ["Contact Sheldyn Gruhn", "mailto:sheldyngruhn.studio@gmail.com"],
+      ["Fine Art & Literature", "https://sheldyngruhnpoetry.us.mw/"]
+    ]
+  ],
+  [
     "contact",
     [
       "contact",
@@ -562,15 +571,19 @@ export const entries = [
       "hire",
       "booking"
     ],
-    "For professional and general inquiries, contact GRVEZ VAULT at contact@grvezvaultofficial.us. Fine art commissions and literary opportunities can also be directed through Sheldyn Gruhn’s independent site.",
+    "For professional and general inquiries, contact GRVEZ VAULT at contact@grvezvaultofficial.us. Literary correspondence goes directly to Sheldyn Gruhn; fine art commissions can be directed through her independent site.",
     [
       [
         "Contact GRVEZ VAULT",
         "/contact"
       ],
       [
-        "Send an email",
+        "Send GRVEZ VAULT an email",
         "mailto:contact@grvezvaultofficial.us"
+      ],
+      [
+        "Contact Sheldyn Gruhn — literary",
+        "mailto:sheldyngruhn.studio@gmail.com"
       ],
       [
         "Fine Art & Literature",
@@ -641,6 +654,10 @@ export function findAnswer(input, context) {
     const entry=entries.find(e=>e[0]===context);
     if(entry) return [entry[0],[], 'The best place for the full record is here.',entry[3]];
   }
+  // Literary correspondence belongs to the author, not the archive.
+  const literary = /\b(literary|literature|poet|poetry|poems?|spoken word|written ruins|author|writing|sheldyn gruhn|publication|publishing|publisher|literary agent|manuscripts?)\b/.test(q);
+  const correspondence = /\b(contact|email|correspondence|inquir(?:y|ies)|submit|submission|submissions|publish|publishing|publisher|publication|opportunities|interview|permission|rights|licen[cs](?:e|ing)|booking|agent)\b/.test(q);
+  if ((literary && correspondence) || (correspondence && ['poetry','literary-contact'].includes(context) && !/\b(grvez vault|music|sync|merchandise|vaultline)\b/.test(q))) return entries.find(e=>e[0]==='literary-contact');
   // Explicit service intents take precedence over broad topical words.
   if (/\b(licen[cs](?:e|ing)|synchroni[sz]ation|sync deal|music supervisor|contact|email|business inquiry|press inquiry|interview)\b/.test(q)) return entries.find(e=>e[0]==='contact');
   if (/\b(refund|order status|previous purchase|return policy|shipping|merchandise)\b/.test(q) && !has(q,'out of order')) return entries.find(e=>e[0]==='vaultline');

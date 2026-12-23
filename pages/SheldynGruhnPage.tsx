@@ -78,7 +78,7 @@ export function SheldynGruhnPage() {
         <p className="author-kicker">Literary Inquiries</p>
         <h2 id="literary-contact">Contact</h2>
         <p>Literary correspondence, publication inquiries, and spoken-word opportunities.</p>
-        <Link className="author-link" to="/contact">Contact GRVEZ VAULT →</Link>
+        <a className="author-link" href={`mailto:${siteConfig.literaryEmail}`}>Contact Sheldyn Gruhn →</a>
         <p className="author-note">All poetry © Sheldyn Gruhn. All rights reserved.</p>
       </section>
     </div>

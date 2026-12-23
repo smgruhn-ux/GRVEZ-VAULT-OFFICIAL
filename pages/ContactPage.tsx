@@ -9,7 +9,16 @@ const contactSections = [
     title: 'General Contact',
     description: 'For general correspondence, archive and project inquiries, media or creative inquiries, and questions about previous Vaultline purchases.',
     email: siteConfig.contactEmail,
+    label: siteConfig.contactEmail,
     accent: 'vault',
+  },
+  {
+    eyebrow: 'SHELDYN GRUHN',
+    title: 'Literary Correspondence',
+    description: 'Publication inquiries, literary correspondence and spoken-word opportunities.',
+    email: siteConfig.literaryEmail,
+    label: 'Contact Sheldyn Gruhn',
+    accent: 'author',
   },
 ];
 
@@ -36,7 +45,7 @@ export function ContactPage() {
                 <p>{section.description}</p>
               </div>
               <a className="contact-email" href={`mailto:${section.email}`}>
-                <span>{section.email}</span><span aria-hidden="true">→</span>
+                <span>{section.label}</span><span aria-hidden="true">→</span>
               </a>
             </article>
           ))}
