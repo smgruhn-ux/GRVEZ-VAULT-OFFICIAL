@@ -20,7 +20,7 @@ export function VaultlinePage() {
           <p>As my work continues to evolve, I have chosen to step away from the clothing line and devote more of my creative energy to literature and fine art.</p>
           <p>Vaultline remains part of the history of GRVEZ VAULT. Its designs and the ideas behind them will always belong to that chapter of the work.</p>
           <p>Thank you to everyone who supported Vaultline in any capacity. For inquiries regarding previous purchases, please contact GRVEZ VAULT.</p>
-          <p>— Sheldyn Gruhn / Gizzy Graves</p>
+          <p>— Sheldyn Gruhn</p>
           <p><a href={siteConfig.portfolioUrl} className="metal-button" target="_blank" rel="noopener noreferrer">EXPLORE SHELDYN GRUHN — FINE ART &amp; LITERATURE</a></p>
           <Link to="/contact" className="metal-button">CONTACT GRVEZ VAULT</Link>
         </section>
