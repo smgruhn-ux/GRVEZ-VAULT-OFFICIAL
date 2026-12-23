@@ -152,74 +152,8 @@ Remain in peacefulness`}
     );
   }
 
-  if (id === "002" || id === "003" || id === "004") {
+  if (["002", "003", "004", "005", "006", "007"].includes(id ?? "")) {
     return <NotFoundPage />;
-  }
-
-  if (id === "005") {
-    return (
-      <section className="page-section poetry-reading-page">
-        <style>{poemTypeStyles}</style>
-        <div className="page-content">
-          <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Record 005" }]} />
-          <p className="eyebrow">RECOVERED RECORD // 005</p>
-          <h1>Archive Fragment</h1>
-          <section className="archive-note">
-            <p className="eyebrow">STATUS</p>
-            <h2>Under Restoration</h2>
-            <p>This archive record has been identified within the chronology but has not yet been fully restored.</p>
-          </section>
-          <div className="record-nav">
-            <Link to="/record/001">{"\u2190"} Forevermore</Link>
-            <Link to="/record/006">Next {"\u2192"}</Link>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  if (id === "006") {
-    return (
-      <section className="page-section poetry-reading-page">
-        <style>{poemTypeStyles}</style>
-        <div className="page-content">
-          <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Record 006" }]} />
-          <p className="eyebrow">RECOVERED RECORD // 006</p>
-          <h1>Archive Fragment</h1>
-          <section className="archive-note">
-            <p className="eyebrow">STATUS</p>
-            <h2>Under Restoration</h2>
-            <p>This recovered record is currently being preserved and catalogued within the archive.</p>
-          </section>
-          <div className="record-nav">
-            <Link to="/record/005">{"\u2190"} Previous</Link>
-            <Link to="/record/007">Next {"\u2192"}</Link>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  if (id === "007") {
-    return (
-      <section className="page-section poetry-reading-page">
-        <style>{poemTypeStyles}</style>
-        <div className="page-content">
-          <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: "Record 007" }]} />
-          <p className="eyebrow">RECOVERED RECORD // 007</p>
-          <h1>Archive Fragment</h1>
-          <section className="archive-note">
-            <p className="eyebrow">STATUS</p>
-            <h2>Under Restoration</h2>
-            <p>Restoration of this record is still in progress. Additional documents and supporting material will be added as the archive expands.</p>
-          </section>
-          <div className="record-nav">
-            <Link to="/record/006">{"\u2190"} Previous</Link>
-            <Link to="/record/008">Founding Edition {"\u2192"}</Link>
-          </div>
-        </div>
-      </section>
-    );
   }
 
   if (id === "008") {
@@ -266,19 +200,5 @@ Remain in peacefulness`}
     );
   }
 
-  return (
-    <section className="page-section poetry-reading-page">
-        <style>{poemTypeStyles}</style>
-      <div className="page-content">
-        <Breadcrumb items={[{ label: "Archive", to: "/archive" }, { label: "Manuscripts" }, { label: `Record ${id}` }]} />
-        <p className="eyebrow">ARCHIVE RECORD</p>
-        <h1>Record {id}</h1>
-        <p>This archive record is currently undergoing restoration.</p>
-        <div className="record-nav">
-          <Link to="/manuscripts">{"\u2190"} Return to Archive</Link>
-          <span />
-        </div>
-      </div>
-    </section>
-  );
+  return <NotFoundPage />;
 }

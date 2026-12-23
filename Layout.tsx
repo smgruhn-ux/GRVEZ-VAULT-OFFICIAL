@@ -72,7 +72,7 @@ export function Layout({ children }: LayoutProps) {
     const robots = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
     const isRetiredRecord = /^\/record\/00[234567]\/?$/.test(pathname);
     if (robots) robots.content = isRetiredRecord ? "noindex, follow" : "index, follow";
-    if (/^\/record\/00[234]\/?$/.test(pathname)) document.title = "Not Found | GRVEZ VAULT";
+    if (/^\/record\/00[234567]\/?$/.test(pathname)) document.title = "Not Found | GRVEZ VAULT";
     const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
     if (ogUrl && canonical) ogUrl.content = canonical.href;
     const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
@@ -209,7 +209,7 @@ export function Layout({ children }: LayoutProps) {
             <li><Link to="/relational-continuity">Relational Continuity</Link></li>
             <li><Link to="/films">Films & Media</Link></li>
             <li><Link to="/vaultline">Vaultline Announcement</Link></li>
-            <li><Link to="/after-dark-dwellings">After Dark Dwellings</Link></li>
+            <li><a href="https://afterdarkdwellings.us/">After Dark Dwellings</a></li>
           </ul>
         </div>
         <div className="footer-column">

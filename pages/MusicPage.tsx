@@ -60,7 +60,7 @@ export function MusicPage() {
               <p>{outOfOrderEP.note}</p>
               <div className="out-of-order-promo-actions">
                 <a className="metal-button" href={outOfOrderEP.appleMusic} target="_blank" rel="noreferrer">Listen on Apple Music ↗</a>
-                <a className="metal-button secondary" href={outOfOrderEP.spotify} target="_blank" rel="noreferrer">Find on Spotify ↗</a>
+                <a className="metal-button secondary" href={outOfOrderEP.spotify} target="_blank" rel="noreferrer">Listen on Spotify ↗</a>
               </div>
             </div>
           </div>

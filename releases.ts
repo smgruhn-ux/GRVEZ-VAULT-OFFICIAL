@@ -51,7 +51,7 @@ export const outOfOrderEP = {
   artist: 'DXXD GRVEZ',
   image: '/842255732_17906498292591284_1690210242918157018_n.jpg',
   appleMusic: 'https://music.apple.com/us/album/out-of-order-ep/6820591312',
-  spotify: 'https://open.spotify.com/search/DXXD%20GRVEZ%20Out%20of%20Order',
+  spotify: 'https://open.spotify.com/album/0LBgJPC4WA3xSm370kzmkj',
   note: "Out of Order was released under DXXD GRVEZ, a collaborative music project between Gizzy Graves and DMONIX. The EP retains its original artist credit.",
   tracks: ['Head Noise', 'Withering', 'Out of Order', 'Warning Sign', 'Under and Over', 'Presure Sick'],
 };
