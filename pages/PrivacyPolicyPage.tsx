@@ -12,7 +12,7 @@ export function PrivacyPolicyPage() {
           <h2>Correspondence</h2>
           <p>If you email GRVEZ VAULT, the information you provide may be used to respond to your inquiry and maintain correspondence.</p>
           <h2>MURMUR</h2>
-          <p>MURMUR is currently provided through Zapier Chatbots, a third-party service. Messages submitted through the chatbot may be processed and retained by Zapier, including conversation inputs and responses. Please do not submit confidential or sensitive personal information through the chatbot. See <a href="https://zapier.com/legal/data-privacy" target="_blank" rel="noopener noreferrer">Zapier’s data privacy information</a> and <a href="https://zapier.com/legal/data-retention-deletion" target="_blank" rel="noopener noreferrer">data retention information</a>.</p>
+          <p>MURMUR is a built-in archive guide. Questions and responses are processed in your browser using curated public archive information. The guide does not send messages to an external chatbot provider or save conversation history on a server. When you follow an external link, that website’s own privacy practices apply.</p>
           <h2>External services</h2>
           <p>Links to independent websites and third-party streaming or media services are governed by those providers’ own privacy practices.</p>
           <p>Privacy inquiries: <a href="mailto:contact@grvezvaultofficial.us">contact@grvezvaultofficial.us</a>.</p>
